@@ -1,10 +1,17 @@
 Installing the gem:
 
+<pre>
+<code>
   gem install net_dav
-
+</code>
+</pre>
 and if you want acceleration for large files (from 4MB/s to 20MB/s in my setup):
 
+<pre>
+<code>
   gem install curb
+</code>
+</pre>
 
 If you're having install issues with nokogiri on Mac OS X read
 http://wiki.github.com/tenderlove/nokogiri/what-to-do-if-libxml2-is-being-a-jerk
