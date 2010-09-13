@@ -25,7 +25,8 @@ dav.credentials(ENV['DAVUSER'],ENV['DAVPASS'])
 
 dav.find('.',:recursive=>true,:suppress_errors=>true,:filename=>/\.html|\.xml$/) do | item |
   puts "Checking: " + item.url.to_s
-  if item.content.gsub!("www.wrong.com", "www.right.com")
+  if( item.content =~ /www.wrong.com/ )
+    item.content = item.content.gsub("www.wrong.com", "www.right.com")
     puts "Updated: " + item.url.to_s
   end
 end
