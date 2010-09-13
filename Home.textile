@@ -7,6 +7,7 @@ Net::DAV uses Net::Http and Nokogiri for XML. Curb can be used for HTTP if avail
 *Traversing files on remote WebDAV server*
 
 It can be used for scripts to do ad-hoc operations on large static websites with webdav server extensions. This script updates links in files in the folder "https://webdav.server.com/news/" with .html or .xml file extensions from 'www.wrong.com' to 'www.right.com'. Username and passord are read from the environment variables DAVUSER and DAVPASS.
+
 <pre>
 <code>
 require 'rubygems'
@@ -25,4 +26,5 @@ dav.find('.',:recursive=>true,:suppress_errors=>true,:filename=>/\.html|\.xml$/)
 end
 </code>
 </pre>
+
 The <code>:suppress_errors</code> option, makes the find print out a warning instead of raising an exception if it should stumble upon an error like a directory that returns a "403 Forbidden" error. The <code>:filename</code> option can be either a regexp or a string. 
