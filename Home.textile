@@ -2,6 +2,8 @@ Net::DAV is a WebDAV library in the style of Net::HTTP.
 
 It can be used for scripts to do ad-hoc operations on large static websites with webdav server extensions. This script updates links in files in the folder "https://webdav.server.com/news/" with .html or .xml file extensions from 'www.wrong.com' to 'www.right.com'. Username and passord are read from the environment variables DAVUSER and DAVPASS.
 
+<pre>
+<code>
    require 'rubygems'
    require 'net/dav'
 
@@ -16,5 +18,7 @@ It can be used for scripts to do ad-hoc operations on large static websites with
       puts "Updated: " + item.url.to_s
     end
   end
+</code>
+</pre>
 
-The :suppress_errors option to the find method, makes the script print out a warning if it should stumble upon a directory that returns a 403 forbidden error. The :filename option can be either a regexp or a string. 
+The <code>:suppress_errors</code> option to the find method, makes the script print out a warning if it should stumble upon a directory that returns a 403 forbidden error. The <code>:filename</code> option can be either a regexp or a string. 
