@@ -6,7 +6,7 @@ dav props http://www.example.com/about/index.html
 </code>
 </pre>
 
-This will print out something like the following. 
+This should print out something like the this. 
 
 <pre>
 <code>
