@@ -4,20 +4,20 @@ It can be used for scripts to do ad-hoc operations on large static websites with
 
 <pre>
 <code>
-   require 'rubygems'
-   require 'net/dav'
+require 'rubygems'
+require 'net/dav'
 
-   dav = Net::DAV.new("https://webdav.server.com/news/", :curl => false)
-   dav.verify_server = false
-   dav.credentials(ENV['DAVUSER'],ENV['DAVPASS'])
+dav = Net::DAV.new("https://webdav.server.com/news/", :curl => false)
+dav.verify_server = false
+dav.credentials(ENV['DAVUSER'],ENV['DAVPASS'])
 
-  dav.find('.',:recursive=>true,:suppress_errors=>true,:filename=>/\.html|\.xml$/) do |item|
-    puts "Checking: " + item.url.to_s
-    if(item.content =~ /www.wrong.com/)then
-      item.content = item.content.gsub(/www.wrong.com/,"www.right.com")
-      puts "Updated: " + item.url.to_s
-    end
+dav.find('.',:recursive=>true,:suppress_errors=>true,:filename=>/\.html|\.xml$/) do |item|
+  puts "Checking: " + item.url.to_s
+  if(item.content =~ /www.wrong.com/)then
+    item.content = item.content.gsub(/www.wrong.com/,"www.right.com")
+    puts "Updated: " + item.url.to_s
   end
+end
 </code>
 </pre>
 
