@@ -43,6 +43,7 @@ This will print out something like the following.
 </pre>
 
 These properties can be set like this. 
+
 <pre>
 <code>
 require 'rubygems'
