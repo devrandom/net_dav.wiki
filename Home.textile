@@ -5,7 +5,7 @@ It features an API for traversing a directory structure on the server without ha
 
 Net::DAV uses Net::Http and Nokogiri for XML. Curb can be used for HTTP if available.
 
-= Traversing files on remote WebDAV server
+.h2 Traversing files on remote WebDAV server
 It can be used for scripts to do ad-hoc operations on large static websites with webdav server extensions. This script updates links in files in the folder "https://webdav.server.com/news/" with .html or .xml file extensions from 'www.wrong.com' to 'www.right.com'. Username and passord are read from the environment variables DAVUSER and DAVPASS.
 
 <pre>
