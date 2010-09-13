@@ -1,4 +1,10 @@
-Net::DAV is a WebDAV client library in the style of Net::HTTP. 
+<h2>Net::DAV Ruby WebDAV client</h2>
+
+Net::DAV is a Ruby WebDAV client library in the style of Net::HTTP. 
+
+<div style="text-align: center;">
+<img src="http://github.com/thomasfl/net_dav/raw/master/net_dav.gif">
+</div>
 
 The Net::DAV gem makes it easier to read and update properties on files and folders on WebDAV enabled web servers. It features an API for traversing a directory structure on the server without having to mount the remote server as a local file system, and methods for authentication, copy, move, delete and write. 
 
